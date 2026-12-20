@@ -1,0 +1,4 @@
+{
+  "method": "rerank",
+  "threshold": 0.3
+}

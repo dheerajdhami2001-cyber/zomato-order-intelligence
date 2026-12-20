@@ -1,0 +1,22 @@
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+tabulate==0.10.0
+joblib==1.5.3
+imbalanced-learn==0.14.2
+xgboost-cpu==3.4.1 ; sys_platform == "linux" and platform_machine == "x86_64"
+xgboost==3.4.1 ; sys_platform != "linux" or platform_machine != "x86_64"
+shap==0.54.1
+torch==2.8.0
+chromadb==1.5.5
+transformers==4.57.6
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0
+fastapi==0.141.1
+pydantic==2.14.4
+starlette==1.6.0
+uvicorn==0.52.1
+httpx==0.28.1
+httpx2==2.18.1

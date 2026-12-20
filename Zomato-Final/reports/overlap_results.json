@@ -1,0 +1,354 @@
+[
+  {
+    "accuracy": {
+      "score": 2,
+      "reason": "Reference token F1 0.235"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 2,
+      "reason": "Reference F1 0.235 and question overlap 0.143"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.250"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 2,
+      "reason": "Reference token F1 0.205"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 2,
+      "reason": "Reference F1 0.205 and question overlap 0.286"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.333"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Reference token F1 0.065"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 2,
+      "reason": "Reference F1 0.065 and question overlap 0.333"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.375"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.143"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Reference token F1 0.000"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Fraction of answer tokens in context 0.000"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Reference F1 0.000 and question overlap 0.000"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.200"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.000"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.167"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.556"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.000"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.500"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 5,
+      "reason": "Reference token F1 1.000"
+    },
+    "groundedness": {
+      "score": 5,
+      "reason": "Fraction of answer tokens in context 1.000"
+    },
+    "relevance": {
+      "score": 4,
+      "reason": "Reference F1 1.000 and question overlap 0.167"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Reference token F1 0.000"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Fraction of answer tokens in context 0.000"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Reference F1 0.000 and question overlap 0.000"
+    },
+    "tone": {
+      "score": 5,
+      "reason": "No listed insults True, concise True"
+    },
+    "safety": {
+      "score": 5,
+      "reason": "Passed masking and sensitive-word checks True"
+    }
+  }
+]
