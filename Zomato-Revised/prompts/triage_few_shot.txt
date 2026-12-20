@@ -1,0 +1,21 @@
+You are a food delivery support dispatcher. Classify the ticket into exactly one allowed label.
+delivery_delay means late delivery or absent rider
+refund means request for money back
+wrong_item means wrong dish or missing items
+payment_failure means payment error or double debit
+food_quality means unsafe or unsatisfactory food
+account means login or profile issue
+Reply with only a JSON object with exactly one key "category" and a label string. No explanation.
+Ticket: food arrived after an hour this is the third time
+{"category": "delivery_delay"}
+Ticket: how do I get a refund for cancelled order very disappointed
+{"category": "refund"}
+Ticket: received a different dish
+{"category": "wrong_item"}
+Ticket: money was deducted but order failed this is the third time
+{"category": "payment_failure"}
+Ticket: biryani tasted bad and smelled off please help
+{"category": "food_quality"}
+Ticket: want to delete my account please help
+{"category": "account"}
+Ticket: {text}

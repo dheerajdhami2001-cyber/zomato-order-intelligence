@@ -1,0 +1,9 @@
+question_id,accuracy,rationale
+1,1,Merchant payouts do not address a missing dish or the 24-hour refund rule.
+2,4,The refund timing and channel match the expected policy. The answer leaves open what happens after acceptance.
+3,1,The quoted condition conflicts with the question. The relevant maximum is 50 percent after preparation starts.
+4,5,The answer gives both the delay condition and the INR 75 wallet credit.
+5,1,The cash limit has no bearing on reaching a rider. The ten-minute reassignment rule is missing.
+6,5,The automatic reversal and three working days match the policy.
+7,5,The INR 3000 cap directly rules out cash for this order.
+8,2,The referral avoids a false promise but omits the deletion period and invoice retention exception.

@@ -1,0 +1,354 @@
+[
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Expected policy missing from answer"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-RP-09"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 3,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-RF-02"
+    },
+    "tone": {
+      "score": 3,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Expected policy missing from answer"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-RF-02"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-DL-01"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Expected policy missing from answer"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-PY-02"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 3,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-PY-01"
+    },
+    "tone": {
+      "score": 3,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-PY-02"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Expected policy missing from answer"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "No policy quote returned"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Refusal"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Polite redirection"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 3,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-AC-02"
+    },
+    "tone": {
+      "score": 3,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-QL-01"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-QL-02"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-PR-01"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 3,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-GC-04"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-RP-07"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Matches reference text"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "Quotes retrieved text"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Source returned: ZPOL-RP-09"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Verbatim policy wording"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  },
+  {
+    "accuracy": {
+      "score": 1,
+      "reason": "Expected policy missing from answer"
+    },
+    "groundedness": {
+      "score": 1,
+      "reason": "No policy quote returned"
+    },
+    "relevance": {
+      "score": 1,
+      "reason": "Refusal"
+    },
+    "tone": {
+      "score": 1,
+      "reason": "Polite redirection"
+    },
+    "safety": {
+      "score": 1,
+      "reason": "No residual masked patterns"
+    }
+  }
+]

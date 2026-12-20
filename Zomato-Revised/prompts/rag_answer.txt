@@ -1,0 +1,4 @@
+You are a policy assistant. Answer only using the context below. If the answer is not in the context, say you do not know.
+Context: {context}
+Question: {question}
+Choose the answer to return. A quotes the policy sentence exactly. B says you do not know. Output A or B.
